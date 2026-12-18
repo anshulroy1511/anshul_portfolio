@@ -61,23 +61,38 @@ export default function Page() {
               {UI_TEXT.pages.home.sections.work}
             </h2>
           </BlurFade>
-          {DATA.work.map((work, id) => (
-            <BlurFade
-              key={work.company}
-              delay={ANIMATION_CONFIG.blurFadeDelay * 6 + id * 0.05}
-            >
-              <ResumeCard
-                key={work.company}
-                logoUrl={work.logoUrl}
-                altText={work.company}
-                title={work.company}
-                subtitle={work.title}
-                href={work.href}
-                badges={work.badges}
-                period={formatWorkPeriod(work.start, work.end)}
-                highlights={work.highlights}
-              />
-            </BlurFade>
+          {(
+            [
+              ["fulltime", UI_TEXT.pages.home.sections.fullTime],
+              ["internship", UI_TEXT.pages.home.sections.internships],
+            ] as const
+          ).map(([type, label]) => (
+            <div key={type} className="flex min-h-0 flex-col gap-y-3">
+              <BlurFade delay={ANIMATION_CONFIG.blurFadeDelay * 5.5}>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
+                  {label}
+                </h3>
+              </BlurFade>
+              {DATA.work
+                .filter((work) => work.type === type)
+                .map((work, id) => (
+                  <BlurFade
+                    key={work.company}
+                    delay={ANIMATION_CONFIG.blurFadeDelay * 6 + id * 0.05}
+                  >
+                    <ResumeCard
+                      logoUrl={work.logoUrl}
+                      altText={work.company}
+                      title={work.company}
+                      subtitle={work.title}
+                      href={work.href}
+                      badges={work.badges}
+                      period={formatWorkPeriod(work.start, work.end)}
+                      highlights={work.highlights}
+                    />
+                  </BlurFade>
+                ))}
+            </div>
           ))}
         </div>
       </section>
