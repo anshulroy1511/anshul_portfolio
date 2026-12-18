@@ -30,6 +30,8 @@ export const UI_TEXT: UIText = {
       sections: {
         about: "About",
         work: "Work Experience",
+        fullTime: "Full-time",
+        internships: "Internships",
         education: "Education",
         skills: "Skills",
         projects: "Projects",

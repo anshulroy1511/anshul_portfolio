@@ -43,6 +43,7 @@ export interface ContactInfo {
 }
 
 export interface WorkExperience {
+  type: "fulltime" | "internship";
   company: string;
   href: string;
   badges: string[];

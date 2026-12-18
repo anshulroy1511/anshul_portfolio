@@ -45,7 +45,7 @@ export const DATA: ResumeData = {
   description:
     "AI Full Stack Developer specializing in MERN, Next.js, and AI-powered applications. I build scalable web platforms, intelligent automation systems, and real-world products that solve problems and create impact 🚀",
   summary:
-    "I'm a **AI Full Stack Developer** with **1 year of internship experience** building and shipping scalable products across fintech and startup ecosystems—not just learning, but contributing to real production codebases. My expertise includes  **MERN Stack, Next.js, PostgreSQL, REST APIs**, and AI technologies like **LLMs, RAG, Prompt Engineering, LangChain, Ollama, OpenAI API, Vapi AI, and ElevenLabs**. I have solved **400+ DSA problems** in Java across platforms like LeetCode and GeeksforGeeks, strengthening my problem-solving skills and core understanding of Data Structures, Algorithms, OOPs, DBMS, OS, and Computer Networks.",
+    "I'm a **Software Development Engineer at Trao Technologies**, building multi-tenant APIs, async AI pipelines, and RAG platforms with **Node.js, TypeScript, Hono, Prisma, Redis, BullMQ, and Qdrant**. Before that, I spent **1 year as an intern** building and shipping scalable products across fintech and startup ecosystems—not just learning, but contributing to real production codebases. My expertise includes **MERN Stack, Next.js, PostgreSQL, REST APIs**, and AI technologies like **LLMs, RAG, Prompt Engineering, LangChain, Ollama, OpenAI API, Vapi AI, and ElevenLabs**. I have solved **400+ DSA problems** in Java across platforms like LeetCode and GeeksforGeeks, strengthening my problem-solving skills and core understanding of Data Structures, Algorithms, OOPs, DBMS, OS, and Computer Networks.",
   avatarUrl: "/anshull.png",
   skills: [
     {
@@ -179,6 +179,24 @@ export const DATA: ResumeData = {
   },
   work: [
     {
+      type: "fulltime",
+      company: "Trao Technologies LLP",
+      href: "https://www.trao.ai/",
+      badges: [],
+      location: "Remote",
+      title: "Software Development Engineer",
+      logoUrl: "/trao.jpg",
+      start: "May 2026",
+      end: "Present",
+      highlights: [
+        "Developed and maintained multi-tenant REST APIs using Node.js, TypeScript, Hono, and Prisma, implementing authentication, RBAC, third-party integrations, and secure tenant-level data isolation.",
+        "Optimized PostgreSQL queries by resolving N+1 issues and adding 4 composite indexes, reducing database calls by up to 70% across notification and invitation workflows.",
+        "Engineered an asynchronous AI design rendering pipeline using Redis, BullMQ, and Replicate, with background job processing, retry handling, credit management, and multi-view garment generation.",
+        "Built a multi-tenant RAG knowledge platform using Qdrant hybrid search and LLM tool calling, enabling admins to retrieve cited answers from business documents and live platform data through streamed responses.",
+      ],
+    },
+    {
+      type: "internship",
       company: "JobLuxe",
       href: "https://www.jobluxe.in/",
       badges: [],
@@ -199,6 +217,7 @@ export const DATA: ResumeData = {
       ],
     },
     {
+      type: "internship",
       company: "Fundfina",
       badges: [],
       href: "https://www.fundfina.com/",
@@ -215,6 +234,7 @@ export const DATA: ResumeData = {
       ],
     },
     {
+      type: "internship",
       company: "RARO Professionals",
       badges: [],
       href: "https://www.raroprofessional.in/",
@@ -231,6 +251,7 @@ export const DATA: ResumeData = {
       ],
     },
     {
+      type: "internship",
       company: "Tastezy Marketplace",
       badges: [],
       href: "https://www.neuxaglobal.com/",
@@ -274,6 +295,63 @@ export const DATA: ResumeData = {
     },
   ],
   projects: [
+    {
+      title: "OrchestrixAI — Multi-Agent LLM System",
+      href: "https://github.com/anshulroy1511/OrchestrixAI",
+      dates: "May 2026",
+      status: "active",
+      description:
+        "A multi-agent LLM orchestration system where an orchestrator dynamically routes queries across decomposition, multi-hop RAG, critique, and synthesis agents with tool calling, SSE streaming, and full execution traces. Includes a 15-case evaluation pipeline with adversarial tests and a self-improving meta agent that proposes prompt rewrites for human approval.",
+      technologies: [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "OpenAI API",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "Docker",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/anshulroy1511/OrchestrixAI",
+          icon: Icons.github,
+        },
+      ],
+      image: "/orchestrixai.png",
+    },
+    {
+      title: "AI Trip Planner",
+      href: "https://aitrip-planner-frontend.onrender.com",
+      dates: "Apr 2026",
+      status: "active",
+      description:
+        "A multi-user AI travel planner that generates day-by-day itineraries with OpenAI GPT-4o Mini and Unsplash destination imagery. Users can regenerate any day with custom preferences, add or remove activities, get smart itinerary alerts, and manage multiple trips from a personal dashboard.",
+      technologies: [
+        "Next.js",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "OpenAI API",
+        "Unsplash API",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://aitrip-planner-frontend.onrender.com",
+          icon: Icons.globe,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/anshulroy1511/AItrip_planner",
+          icon: Icons.github,
+        },
+      ],
+      image: "/aitrip.png",
+    },
     {
       title: "PocketGuard",
       href: "https://pocket-guard-smoky.vercel.app/",

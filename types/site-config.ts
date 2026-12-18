@@ -11,6 +11,8 @@ export interface HomePageText {
   sections: {
     about: string;
     work: string;
+    fullTime: string;
+    internships: string;
     education: string;
     skills: string;
     projects: string;
